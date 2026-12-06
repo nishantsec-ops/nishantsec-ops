@@ -26,6 +26,17 @@ A practical portfolio documenting Linux administration concepts, command-line op
 - Cybersecurity Fundamentals
 - Practical Troubleshooting
 
+## 🛠️ Technologies & Tools
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Red Hat](https://img.shields.io/badge/Red_Hat_RHEL_10-EE0000?style=for-the-badge&logo=redhat&logoColor=white)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+![Networking](https://img.shields.io/badge/Networking-Fundamentals-0078D4?style=for-the-badge)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-Fundamentals-0A66C2?style=for-the-badge)
+
 ### Connect with Me
 
 - GitHub: https://github.com/nishantsec-ops
