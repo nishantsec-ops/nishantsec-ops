@@ -1,24 +1,32 @@
-## Hi, I'm Nishant 
-<!--
-**nishantsec-ops/nishantsec-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-# Hi, I'm Nishant 👋
+# Hi, I'm Nishant Singh 👋
 
-## 🔐 About Me
-- 🎓 Cybersecurity Student
-- 🐧 Learning Linux
-- 🐍 Learning Python
-- 💻 Building hands-on cybersecurity skills
+### Cybersecurity Learner | Linux Administration | Networking
 
-## 🚀 Current Focus
-- Linux Essentials
-- Python
-- Github
+I'm a Commerce graduate transitioning into the cybersecurity field. Currently building my technical foundation through structured learning, practical lab exercises and personal projects.
 
-## 📚 Goals for 2026
-- Build strong Linux Fundamentals
-- Learn Python for Cybersecurity
-- Complete pratical Cybersecurity labs
-- Build real-world projects
+### Technical Skills & Learning
 
----
-⭐ Thanks for visiting my profile!
+- **Linux Administration:** RHEL 10, Linux commands, user and group management, file permissions
+- **Networking:** Basic networking concepts, IP addressing, DNS and DHCP
+- **Programming:** Python and SQL fundamentals
+- **Cybersecurity:** Currently learning cybersecurity fundamentals and ethical hacking concepts
+
+### Projects
+
+**Linux Administration Lab | RHEL 10**
+
+A practical portfolio documenting Linux administration concepts, command-line operations and troubleshooting approaches.
+
+[View Project](https://github.com/nishantsec-ops/linux-administration-lab)
+
+### Currently Learning
+
+- Linux System Administration
+- Networking Fundamentals
+- Cybersecurity Fundamentals
+- Practical Troubleshooting
+
+### Connect with Me
+
+- GitHub: https://github.com/nishantsec-ops
+- LinkedIn: https://linkedin.com/in/nishant-937b1341b/
